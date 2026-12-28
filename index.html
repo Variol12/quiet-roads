@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#101713" />
+    <meta name="description" content="Quiet Roads — a peaceful motorcycle countryside exploration game." />
+    <title>Quiet Roads</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="scene" aria-label="Quiet Roads 3D world"></div>
+      <div class="brand"><span class="brand-mark">QR</span><span>QUIET ROADS</span></div>
+      <div class="hud">
+        <div class="location"><span class="live-dot"></span><span id="location-label">COUNTRYSIDE · FREE RIDE</span></div>
+        <div class="speed"><strong id="speed">0</strong><span>KM/H</span></div>
+      </div>
+      <div class="hint" id="hint">Explore at your own pace</div>
+      <div class="controls">
+        <div class="steering">
+          <button class="control-btn" id="left" aria-label="Steer left">‹</button>
+          <button class="control-btn" id="right" aria-label="Steer right">›</button>
+        </div>
+        <div class="riding">
+          <button class="control-btn camera-btn" id="camera">CAM</button>
+          <button class="control-btn brake" id="brake">BRAKE</button>
+          <button class="control-btn throttle" id="throttle">RIDE</button>
+        </div>
+      </div>
+      <div class="loading" id="loading"><div class="loader"></div><span>PREPARING THE ROAD</span></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
