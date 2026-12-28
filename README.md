@@ -1,36 +1,43 @@
 # Quiet Roads
 
-A peaceful, mobile-first 3D motorcycle countryside exploration game.
+A peaceful, landscape-first motorcycle countryside exploration game built with Vite and Three.js.
 
-## Project status
+## Current playable foundation
 
-This repository is the real application project. The current milestone is the playable foundation: a lightweight 3D countryside scene, a rideable touring motorcycle, touch controls, and first-/third-person cameras. It is not yet a finished commercial-quality open world.
+- Winding countryside road with shoulders, road markings, rolling hills, roadside trees, grass and timber fences.
+- Touring motorcycle model with rider, wheels, brake discs, mirrors, lights and a sprung visual chassis.
+- Free-ride handling with progressive acceleration, coasting drag, braking, steering response, lean and wheel rotation.
+- Switchable chase and rider-perspective cameras.
+- Touch controls for mobile, plus keyboard controls for desktop.
+- Responsive full-screen layout designed primarily for landscape play. Portrait remains supported, but landscape gives the intended wider view.
+
+This is an early playable foundation, not a finished commercial-scale open world. Real-device testing and further physics, world detail, sound and optimization work remain.
+
+## Controls
+
+- **RIDE** — hold to accelerate.
+- **BRAKE** — hold to slow down.
+- **‹ / ›** — steer left and right.
+- **CHASE / RIDER** — switch camera.
+- Desktop: WASD or arrow keys; **C** switches camera.
 
 ## Development
 
-- Node.js 20+
-- Vite
-- Three.js
+Node.js 20+:
 
 ```bash
 npm install
 npm run dev
+npm run build
 ```
 
-Build the web app:
+## Cloudflare
+
+The repository includes `wrangler.jsonc` for Cloudflare Workers Static Assets. Deploy after connecting the repository and authorizing a dedicated Cloudflare build token:
 
 ```bash
 npm run build
-npm run preview
+npx wrangler deploy
 ```
 
-## Design direction
-
-- Calm free-roam exploration; no racing timers or pressure.
-- Realistic, mature visual direction.
-- Mobile-first controls and responsive layout.
-- Gradual world and vehicle improvements, keeping working features stable.
-
-## Deployment
-
-Cloudflare Workers with Static Assets is the intended hosting target. Git-connected automatic deployment will be configured after the Cloudflare GitHub repository authorization is available.
+GitHub Actions runs a production build check on pushes and pull requests to `main`.
